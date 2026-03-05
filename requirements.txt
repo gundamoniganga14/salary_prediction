@@ -1,2 +1,6 @@
-conda install matplotlib
+streamlit
+pandas
+numpy
 matplotlib
+seaborn
+scikit-learn
